@@ -1638,7 +1638,7 @@ scripts.forEach(src => document.write(`<script src="${src}${cacheBuster}"><\/scr
 <i class="fab fa-whatsapp"></i>
 </a>
 <script>
-const currentVersion = '8.9';
+const currentVersion = '9.0';
 if (localStorage.getItem('appVersion') !== currentVersion) {
 localStorage.clear();
 localStorage.setItem('appVersion', currentVersion);
@@ -1732,8 +1732,8 @@ const defaultProducts = [
 { id: 31, category: "Pizzas Individuales", name: "Fugaza Individual", price: 9500, description: "Individual fugaza tradicional.", image: "fugaza individual", stock: 1000 },
 { id: 32, category: "Pizzas Individuales", name: "Napolitana Individual", price: 9500, description: "Individual napolitana con tomate y ajo.", image: "napolitana individual", stock: 1000 },
 { id: 33, category: "Pizzas Individuales", name: "Especial Individual", price: 10000, description: "Individual especial con jamon y morrones.", image: "piz", stock: 1000 },
-{ id: 34, category: "Pastas", name: "Tallarines con Bolognesa", price: 15000, description: "Pasta fresca con salsa bolognesa casera.", image: "pasta", stock: 1000},
-{ id: 35, category: "Pastas", name: "Ñoquis con Bolognesa", price: 15500, description: "Ñoquis frescos con salsa bolognesa.", image: "ñoquis con bolognesa", stock: 1000 },
+{ id: 34, category: "Pastas", name: "Tallarines con Bolognesa", price: 15000, description: "Pasta fresca con salsa bolognesa casera.", image: "pasta", stock: 0},
+{ id: 35, category: "Pastas", name: "Ñoquis con Bolognesa", price: 15500, description: "Ñoquis frescos con salsa bolognesa.", image: "ñoquis con bolognesa", stock: 0 },
 { id: 36, category: "Pastas", name: "Ravioles con Bolognesa", price: 16000, description: "Ravioles de verdura con salsa bolognesa.", image: "ravioles con bolognesa", stock: 0 },
 { id: 37, category: "Acompañamientos", name: "Porción de Fritas", price: 9000, description: "Porción grande de papas fritas.", image: "porcion de fritas", stock: 10000 },
 { id: 38, category: "Acompañamientos", name: "Salchipapas", price: 15000, description: "Porción grande de Salchipapas.", image: "salchipapa", stock: 0},
