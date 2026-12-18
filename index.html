@@ -1646,6 +1646,7 @@ console.log(`Cache local limpiada. Nueva versión: ${currentVersion}`);
 }
 const defaultImages = {
 "bondiola": "bondiola.jpeg",
+"manaos de cola": "manaos de cola.png",
 "milanesa": "milanesa especial.jpeg",
 "tucumano": "tucumano.jpeg",
 "lomito": "lomito premium.jpeg",
@@ -1724,10 +1725,10 @@ const defaultProducts = [
 { id: 23, category: "Pizzas", name: "Napolitana", price: 16500, description: "Pizza napolitana con tomate, ajo y oregano.", image: "pizza napolitana", stock: 1000 },
 { id: 24, category: "Pizzas", name: "Especial", price: 17500, description: "Pizza especial con jamon, morrones y aceitunas.", image: "pizza especial", stock: 1000 },
 { id: 25, category: "Pizzas", name: "Huevo", price: 16000, description: "Pizza de Huevo y especias y aceitunas.", image: "pizza huevo", stock: 1000 },
-{ id: 26, category: "Pizzas", name: "Palmitos", price: 21500, description: "Pizza de Palmitos,jamon,morron, salsa golf y aceitunas.", image: "pizza palmitos", stock: 1000 },
+{ id: 26, category: "Pizzas", name: "Palmitos", price: 21500, description: "Pizza de Palmitos,jamon,morron, salsa golf y aceitunas.", image: "pizza palmitos", stock: 0 },
 { id: 27, category: "Pizzas", name: "Salchichas", price: 17000, description: "Pizza de Salchichas y aceitunas.", image: "pizza salchichas", stock: 1000 },
 { id: 28, category: "Pizzas", name: "Choclo", price: 16000, description: "Choclo y aceitunas.", image: "pizza choclo", stock: 0 },
-{ id: 29, category: "Pizzas", name: "Americana", price: 21000, description: "Pizza de Huevo frito papas fritas y aceitunas.", image: "pizza americana", stock: 100 },
+{ id: 29, category: "Pizzas", name: "Americana", price: 21000, description: "Pizza de Huevo frito papas fritas y aceitunas.", image: "pizza americana", stock: 1000 },
 { id: 30, category: "Pizzas Individuales", name: "Muzzarella Individual", price: 8500, description: "Individual con queso muzzarella.", image: "muzzarella individual", stock: 1000 },
 { id: 31, category: "Pizzas Individuales", name: "Fugaza Individual", price: 9500, description: "Individual fugaza tradicional.", image: "fugaza individual", stock: 1000 },
 { id: 32, category: "Pizzas Individuales", name: "Napolitana Individual", price: 9500, description: "Individual napolitana con tomate y ajo.", image: "napolitana individual", stock: 1000 },
@@ -1751,7 +1752,8 @@ const defaultProducts = [
 { id: 50, category: "Combos", name: "Combo (6) Hamburguesa Zapping con Fritas + Pizza Especial", price: 45500, description: "Delicioso combo para compartir entre 6 personas.", image: "hamburguesa zapping", stock: 0 },
 { id: 51, category: "Combos", name: "Combo (2) de 2 Hamburguesas", price: 27000, description: "Delicioso combo para compartir entre 2 personas.", image: "hamburguesa completa", stock: 1000 },
 { id: 52, category: "Combos", name: "Combo (3) Pizza Muzzarella + 2 Hamburguesas Completas", price: 41000, description: "Delicioso combo para compartir entre 6 personas.", image: "pizza", stock: 1000 },
-{ id: 53, category: "Combos", name: "Combo (1) Pizza Especial + porcion de Fritas", price: 24000, description: "Delicioso combo para compartir.", image: "pizza especial", stock: 1000 }
+{ id: 53, category: "Combos", name: "Combo (1) Pizza Especial + porcion de Fritas", price: 24000, description: "Delicioso combo para compartir.", image: "pizza especial", stock: 1000 },
+{ id: 54, category: "Gaseosas", name: "Manaos de Cola", price: 2700, description: "Deliciosa Cola.", image: "manaos de cola", stock: 1000 }
 ];
 const defaultOffers = [
 { id: 1, day: "lunes", description: "Pastas 10% off los Lunes", discount: 10 },
